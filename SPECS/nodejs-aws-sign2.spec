@@ -6,7 +6,7 @@
 
 Name:		%{?scl_prefix}nodejs-aws-sign2
 Version:    0.6.0
-Release:    1%{?dist}
+Release:    2%{?dist}
 Summary:	AWS signing.
 Url:		http://registry.npmjs.org/aws-sign2/-/aws-sign2-0.5.0.tgz
 Source0:	https://registry.npmjs.org/%{npm_name}/-/%{npm_name}-%{version}.tgz
@@ -39,6 +39,9 @@ cp -pr package.json index.js \
 %doc README.md LICENSE
 
 %changelog
+* Mon May 28 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 0.6.0-2
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Wed Sep 07 2016 Zuzana Svetlikova <zsvetlik@redhat.com> - 0.6.0-1
 - Updated with script
 
